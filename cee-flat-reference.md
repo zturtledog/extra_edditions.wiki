@@ -17,3 +17,9 @@
 **bdsry** *\<id>* **:** break block at <ins>xyz</ins> and put drop in slot \<id>\
 **stfle** *\<file>* **:** set <ins>file</ins> to \<file> \
 **wrtlg** *\<file>* **:** put the <ins>log</ins> in \<file>
+
+##computer inventory slot layout
+
+123
+456
+789
