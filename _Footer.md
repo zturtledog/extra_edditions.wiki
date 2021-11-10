@@ -1,0 +1,1 @@
+i dislike markdown, i spent an hour wrighting this pangds ansd irtds nowaw likws 1 odclkock ands in canrtn inglisd anymoree. it diosent evwelm loodsk lije engoliqu anymore jusr t likae somesort osd badliy desighnde poeredgesanmong language
