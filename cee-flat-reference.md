@@ -20,6 +20,6 @@
 
 ##computer inventory slot layout
 
-123
-456
+123\
+456\
 789
