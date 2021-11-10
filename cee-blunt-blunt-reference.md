@@ -8,12 +8,11 @@
 **setX1** *\<value>* **:** sets <ins>x2</ins> to \<value>\
 **setY1** *\<value>* **:** sets <ins>y2</ins> to \<value>\
 **setZ1** *\<value>* **:** sets <ins>z2</ins> to \<value>\
-**setVc** *\<value>* **:** sets <ins>c</ins> to \<value>\
 **setF1** *\<value>* **:** sets <ins>file1</ins> to \<value>\
 **print** *\<value>* **:** print \<value> in chat\
-**mvBsi** *\<id>* **:** move <ins>c</ins> items from slot \<id> at <ins>xyz</ins> to slot <id> at <ins>x2y2z2</ins>\
-**mvIsi** *\<id>* **:** move <ins>c</ins> items from slot \<id> to slot \<id> at <ins>xyz</ins> \
-**trsid** *\<id>* **:** trash item in slot \<id> of block at <ins>xyz</ins>\
+**mvBsi** *\<id>* **:** move a item from slot \<id> at <ins>xyz</ins> to slot <id> at <ins>x2y2z2</ins>\
+**mvIsi** *\<id>* **:** move a item from slot \<id> to slot \<id> at <ins>xyz</ins> \
+**trsid** *\<id>* **:** trash items in slot \<id> of block at <ins>xyz</ins>\
 **bplce** *\<id>* **:** place block in slot \<id> at <ins>xyz</ins>\
 **bdsry** *\<id>* **:** break block at <ins>xyz</ins> and put drop in slot \<id>\
 **stfle** *\<file>* **:** set <ins>file</ins> to \<file> \
