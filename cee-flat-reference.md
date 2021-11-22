@@ -1,3 +1,5 @@
+## instructions
+
 **\<type>nbt\<register>** *\<name>* **:** sets the \<type> nbt tag \<name> to the \<register>\
 **\<type>set\<register>** *\<value>* **:** sets the \<type> \<register> to \<value>\
 **\<type>get\<register>** *\<name>* **:** sets the \<register> to \<type> nbt tag \<name>  
@@ -10,16 +12,24 @@
 **setZ1** *\<value>* **:** sets <ins>z2</ins> to \<value>\
 **setF1** *\<value>* **:** sets <ins>file1</ins> to \<value>\
 **print** *\<value>* **:** print \<value> in chat\
-**mvBsi** *\<id>* **:** move a item from slot \<id> at <ins>xyz</ins> to slot <id> at <ins>x2y2z2</ins>\
-**mvIsi** *\<id>* **:** move a item from slot \<id> to slot \<id> at <ins>xyz</ins> \
-**trsid** *\<id>* **:** trash items in slot \<id> of block at <ins>xyz</ins>\
-**bplce** *\<id>* **:** place block in slot \<id> at <ins>xyz</ins>\
-**bdsry** *\<id>* **:** break block at <ins>xyz</ins> and put drop in slot \<id>\
-**stfle** *\<file>* **:** set <ins>file</ins> to \<file> \
-**wrtlg** *\<file>* **:** put the <ins>log</ins> in \<file>
+**syslg** *\<value>* **:** adds \<value> to the <ins>usrlog</ins>
 
-##computer inventory slot layout
+## registries
 
-123\
-456\
-789
+[as] 
+[bs]
+[cs]
+[ds]
+[es]
+[an]
+[bn]
+[cn]
+[dn]
+[en]
+[x]
+[y]
+[z]
+[x2]
+[y2]
+[z2]
+
