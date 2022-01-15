@@ -13,7 +13,7 @@ __setZ1__ \<value> **:** sets _z2_ to \<value>\
 __setF1__ \<file> **:** set _file1_ to \<file>\
 __print__ \<value> **:** print \<value> in chat\
 __usrlg__ \<value> **:** add \<value> to _usrlog_ \
-__ping__ \<channel> **:** ping block at _xyz_ on \<channel>
+__cping__ \<channel> **:** ping block at _xyz_ on \<channel>
 
 ## registries
 
