@@ -1,3 +1,5 @@
+MAL or Minecraft Assembly Language is a assembly language made to interface with Minecraft
+
 ## instructions
 
 __\<type>nbt\<register>__ \<name> **:** sets the \<type> nbt tag \<name> to the \<register>\
